@@ -72,7 +72,7 @@
             Controls.Add(flowTasksPanel);
             Controls.Add(panel1);
             Name = "MainForm";
-            Text = "Form1";
+            Text = "Список задач";
             panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
